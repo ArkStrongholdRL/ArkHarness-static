@@ -1,0 +1,15 @@
+# ArkHarness-static
+
+[ArkHarness](https://github.com/ArkStrongholdRL/ArkHarness) 使用的静态数据，以子模块挂在 `assets/static`。
+
+| 目录 | 内容 |
+|---|---|
+| `data/catalog.json` | V3_1 游戏数据目录，由 `python -m harness.catalog` 从引擎导出 |
+| `data/catalog-newsim.json` | V3_1_1 游戏数据目录，来源同上 |
+| `commander/` | 指挥官头像，文件名是指挥官名字的 SHA-256 |
+
+更新时先在这里提交，再到 ArkHarness 更新子模块指向的提交。
+
+## 版权
+
+本项目是非官方的同人项目，与上海鹰角网络科技有限公司没有关联。游戏数据、文字和图片的著作权归上海鹰角网络科技有限公司所有，这里仅供学习和研究，请勿用于商业用途，也不授予任何素材相关的权利。权利人如有异议，请提 Issue，我们会尽快移除。
