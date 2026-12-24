@@ -4,8 +4,7 @@
 
 | 目录 | 内容 |
 |---|---|
-| `data/catalog.json` | V3_1 游戏数据目录，由 ArkHarness 的 `tools/export_catalog.mjs` 从引擎导出 |
-| `data/catalog-newsim.json` | V3_1_1 游戏数据目录，来源同上 |
+| `data/catalog-newsim.json` | V3_1_1 游戏数据目录，由 ArkHarness 的 `tools/export_catalog.mjs` 从引擎导出 |
 | `data/act3autochess-v3_1_1/` | V3_1_1 游戏数据表，ArkGuardRL-Core 和识别模块直接读取 |
 | `commander/` | 指挥官头像，文件名是指挥官名字的 SHA-256 |
 
