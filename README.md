@@ -6,6 +6,7 @@
 |---|---|
 | `data/catalog-newsim.json` | V3_1_1 游戏数据目录，由 ArkHarness 的 `tools/export_catalog.mjs` 从引擎导出 |
 | `data/act3autochess-v3_1_1/` | V3_1_1 游戏数据表，ArkGuardRL-Core 和识别模块直接读取 |
+| `resource/image/`、`resource_pc/image/` | MaaFramework 通用模板和 PC 覆盖模板 |
 | `commander/` | 指挥官头像，文件名是指挥官名字的 SHA-256 |
 
 更新时先在这里提交，再到 ArkHarness 更新子模块指向的提交。
