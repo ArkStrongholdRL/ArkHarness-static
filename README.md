@@ -4,15 +4,10 @@
 
 | 目录 | 内容 |
 |---|---|
-<<<<<<< HEAD
 | `data/catalog-newsim.json` | V3_1_2 游戏数据目录，由 ArkHarness 的 `tools/export_catalog.mjs` 从引擎导出 |
 | `data/act3autochess-v3_1_2/` | V3_1_2 游戏数据表，ArkGuardRL-Core 和识别模块直接读取 |
 | `alpha-ark/` | Core 0.4.2 实战用表，由 [prepare_data.py](https://github.com/ArkStrongholdRL/ArkGuardRL-Core/blob/v0.4.2/tools/prepare_data.py) 使用 Stronghold-Protocol r129 和 AlphaArk v0.3.2 生成，许可见目录内的 NOTICE.md |
-=======
-| `data/catalog-newsim.json` | V3_1_1 游戏数据目录，由 ArkHarness 的 `tools/export_catalog.mjs` 从引擎导出 |
-| `data/act3autochess-v3_1_1/` | V3_1_1 游戏数据表，ArkGuardRL-Core 和识别模块直接读取 |
 | `resource/image/`、`resource_pc/image/` | MaaFramework 通用模板和 PC 覆盖模板 |
->>>>>>> origin/main
 | `commander/` | 指挥官头像，文件名是指挥官名字的 SHA-256 |
 
 更新时先在这里提交，再到 ArkHarness 更新子模块指向的提交。
