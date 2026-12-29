@@ -6,9 +6,11 @@
 |---|---|
 | `data/catalog-newsim.json` | V3_1_2 游戏数据目录，由 ArkHarness 的 `tools/export_catalog.mjs` 从引擎导出 |
 | `data/act3autochess-v3_1_2/` | V3_1_2 游戏数据表，ArkGuardRL-Core 和识别模块直接读取 |
-| `alpha-ark/` | Core 0.4.2 实战用表，由 [prepare_data.py](https://github.com/ArkStrongholdRL/ArkGuardRL-Core/blob/v0.4.2/tools/prepare_data.py) 使用 Stronghold-Protocol r129 和 AlphaArk v0.3.2 生成，许可见目录内的 NOTICE.md |
+| `alpha-ark/` | Core 训练和实战用表，由 [prepare_data.py](https://github.com/ArkStrongholdRL/ArkGuardRL-Core/blob/v0.4.5/tools/prepare_data.py) 使用 Stronghold-Protocol r129 和 AlphaArk v0.3.2 生成，许可见目录内的 NOTICE.md |
 | `resource/image/`、`resource_pc/image/` | MaaFramework 通用模板和 PC 覆盖模板 |
 | `commander/` | 指挥官头像，文件名是指挥官名字的 SHA-256 |
+
+`alpha-ark/engine/diy_v3_1_2.json` 供训练环境和 Core CI 使用，对应 `alpha-ark/data/pool/diy_pool.json`。实战环境使用全量表 `diy_v3_1_2_all.json`。更新自选池时用上面的脚本重新导出两张表。
 
 更新时先在这里提交，再到 ArkHarness 更新子模块指向的提交。
 
